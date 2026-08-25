@@ -5,186 +5,198 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" crossorigin href="/assets/style-D4ik2sL0.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Reddit+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" crossorigin href="/assets/style-13ej26pt.css">
 </head>
-<body class="font-[Reddit_Sans]">
+<body class="site-shell font-[Reddit_Sans]">
 
   <!-- Nav Bar -->
-  <div class="bg-secondary text-white w-full">
-  <div class="navbar bg-secondary text-white max-w-7xl mx-auto">
-    <div class="flex-1">
-      <a class="btn btn-ghost text-xl">ELIZA</a>
+  <header class="site-header">
+    <div class="top-note">
+      <span>frontend development</span>
+      <span>ux-minded interfaces</span>
+      <span>thoughtful web experiences</span>
     </div>
-    <div class="flex-none">
-      <ul class="menu menu-horizontal px-1">
-        <li><a href="#work">Work</a></li>
-        <li><a href="./src/resume.html">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </div>
-  </div>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="brand-mark" href="./index.html">Eliza Kimball</a>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="./src/resume.html">Resume</a>
+        <a href="#contact" class="nav-pill">Contact</a>
+      </div>
+    </nav>
+  </header>
 <main>
   <!-- Hero -->
-  <div class="hero min-h-[80vh]">
-    <div class="hero-content text-center max-w-7xl mx-auto">
-      <div class="max-w-lg">
-        <h1 class="text-7xl font-bold text-accent">Eliza Kimball</h1>
-        <p class="py-6 text-xl">
-          A frontend developer with a passion for solving problems and creating meaningful connections through code.
-        </p>
+  <section class="portfolio-hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">portfolio / selected work</p>
+      <h1 id="hero-title">Eliza Kimball</h1>
+      <p class="hero-intro">
+        Frontend developer crafting warm, useful web experiences with a designer's eye and a builder's steadiness.
+      </p>
+      <div class="hero-actions" aria-label="Hero actions">
+        <a href="#work" class="primary-link">View Work</a>
+        <a href="./src/resume.html" class="secondary-link">Resume</a>
+      </div>
+      <p class="mini-note">based in curiosity, powered by clean code</p>
+    </div>
+    <div class="hero-visual" aria-label="Portrait of Eliza Kimball">
+      <div class="stripe-card">
+        <img src="/assets/eliza-hero-BFmo3Mth.jpg" alt="Eliza Kimball" width="1365" height="2048">
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- About section -->
-   <h2 class="pl-8 text-4xl mt-6 max-w-7xl mx-auto text-secondary">About</h2>
-   <div class="flex w-full flex-col max-w-7xl mx-auto">
-    <div class="divider"></div>
-  </div>
-
-  <div class="hero">
-    <div class="hero-content flex-col lg:flex-row max-w-7xl mx-auto">
-      <img
-        src="/assets/eliza-CK5i2eoS.png" alt="Eliza Kimball" width="500" height="667"
-        class="max-w-sm rounded-lg shadow-2xl w" />
-      <div class="pl-4 max-w-2xl">
-        <p class="py-3">
-          I started my journey at BYU as a computer science major, but it wasn’t until I took Web Essentials that I truly discovered my passion for frontend development. I love the intersection of design and technology—where UX/UI meets problem-solving through code. While I specialize in frontend development, I’m also expanding my technical foundation with a minor in computer science.
+  <section class="about-section" aria-labelledby="about-title">
+    <div class="about-inner">
+      <div class="about-copy">
+        <p class="eyebrow">about / process</p>
+        <h2 id="about-title">Hi, I’m Eliza.</h2>
+        <p>
+          I started my journey at BYU as a computer science major, but it wasn’t until I took Web Essentials that I truly discovered my passion for frontend development. I love the intersection of design and technology, where UX/UI meets problem-solving through code.
         </p>
-        <p class="py-3">
-          Beyond coding and creating, you’ll find me immersed in a good book, exploring the outdoors on a hike, playing the piano, or planning my next adventure.
+        <p>
+          While I specialize in frontend development, I’m also expanding my technical foundation with a minor in computer science. Beyond coding and creating, you’ll find me immersed in a good book, exploring the outdoors on a hike, playing the piano, or planning my next adventure.
         </p>
       </div>
     </div>
-  </div>
+    <div class="about-values" aria-label="What guides my work">
+      <article>
+        <span>01</span>
+        <h3>Clarity</h3>
+        <p>Interfaces should feel calm, readable, and easy to move through.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h3>Craft</h3>
+        <p>I care about the small choices: spacing, states, rhythm, and polish.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h3>Connection</h3>
+        <p>I like building web experiences that feel useful, human, and warm.</p>
+      </article>
+      <article>
+        <span>04</span>
+        <h3>Curiosity</h3>
+        <p>I’m happiest when I’m learning, making, and finding the next better version.</p>
+      </article>
+    </div>
+  </section>
 
   <!-- work -->
-  <h2 id="work" class="pl-8 text-4xl mt-6 max-w-7xl mx-auto text-secondary">Selected Work</h2>
-  <div class="flex w-full flex-col max-w-7xl mx-auto">
-   <div class="divider"></div>
- </div>
-   <div class="flex flex-wrap justify-center gap-4 mb-4">
-
-    <!--card 1-->
-  <div class="card bg-base-100 w-96 shadow-sm">
-    <figure>
-      <img
-        src="/assets/SOE_cover-CItkFPQ3.png"
-        alt="Shoes" />
-    </figure>
-    <div class="card-body">
-      <h2 class="card-title text-black">Advising Page Redesign</h2>
-      <p>Redesigning UVU’s School of Education advising page improved navigation, clarified advisor information, and streamlined the user experience</p>
-      <div class="card-actions justify-end">
-        <button class="btn btn-secondary text-white"><a href="./src/cs_advising.html">Learn More</a></button>
-      </div>
+  <section id="work" class="work-section" aria-labelledby="work-title">
+    <div class="work-heading">
+      <p class="eyebrow">portfolio / selected work</p>
+      <h2 id="work-title">Selected Work</h2>
+      <p>Projects where I practiced turning messy problems into clearer interfaces, reusable components, and more thoughtful digital experiences.</p>
     </div>
-  </div>
 
-  <!--card 2-->
-  <div class="card bg-base-100 w-96 shadow-sm">
-    <figure>
-      <img
-        src="/assets/Js_cover-VkamR0NO.png"
-        alt="Shoes" />
-    </figure>
-    <div class="card-body">
-      <h2 class="card-title text-black">Unlocking the Power of JavaScript</h2>
-      <p>Building a weather app with JavaScript and API integration taught me how to fetch real-time data and update the UI dynamically</p>
-      <div class="card-actions justify-end">
-        <button class="btn btn-secondary text-white "><a href="./src/weather.html">Learn More</a></button>
-      </div>
+    <div class="work-grid">
+      <article class="project-card featured">
+        <div class="project-body">
+          <span class="project-number">01</span>
+          <h3>Advising Page Redesign</h3>
+          <p>Redesigned UVU’s School of Education advising page to improve navigation, clarify advisor information, and streamline the student experience.</p>
+          <div class="project-meta">
+            <span>UX</span>
+            <span>Research</span>
+            <span>Web Design</span>
+          </div>
+          <a href="./src/cs_advising.html" class="project-link">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-body">
+          <span class="project-number">02</span>
+          <h3>Unlocking JavaScript</h3>
+          <p>Built a weather app with JavaScript and API integration to fetch real-time data and update the UI dynamically.</p>
+          <div class="project-meta">
+            <span>JavaScript</span>
+            <span>API</span>
+          </div>
+          <a href="./src/weather.html" class="project-link">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-body">
+          <span class="project-number">03</span>
+          <h3>Modern UI Components</h3>
+          <p>Created reusable interface elements while practicing component logic, structure, and efficient styling systems.</p>
+          <div class="project-meta">
+            <span>Svelte</span>
+            <span>Tailwind</span>
+          </div>
+          <a href="./src/components.html" class="project-link">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-body">
+          <span class="project-number">04</span>
+          <h3>Responsive Design with SASS</h3>
+          <p>Built a responsive diner website with adaptive navigation, dynamic card layouts, and a structured footer.</p>
+          <div class="project-meta">
+            <span>SCSS</span>
+            <span>Responsive</span>
+          </div>
+          <a href="./src/sass.html" class="project-link">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-body">
+          <span class="project-number">05</span>
+          <h3>A Fresh Start for Giving</h3>
+          <p>Redesigned Kids Who Count’s website to create a more engaging, accessible, and user-friendly experience for families.</p>
+          <div class="project-meta">
+            <span>Nonprofit</span>
+            <span>UX/UI</span>
+          </div>
+          <a href="./src/kidswhocount.html" class="project-link">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-body">
+          <span class="project-number">06</span>
+          <h3>JavaScript with TypeScript</h3>
+          <p>Organized TypeScript’s types into approachable groups to practice stronger documentation and technical clarity.</p>
+          <div class="project-meta">
+            <span>TypeScript</span>
+            <span>Docs</span>
+          </div>
+          <a href="./src/tstypes.html" class="project-link">View Project</a>
+        </div>
+      </article>
     </div>
-  </div>
+  </section>
 
-  <!--card 3-->
-  <div class="card bg-base-100 w-96 shadow-sm">
-    <figure>
-      <img
-        src="/assets/tailwind_cover-2IvfJi38.png"
-        alt="Shoes" />
-    </figure>
-    <div class="card-body">
-      <h2 class="card-title text-black">Rebuilding Modern UI Components</h2>
-      <p>Svelte and Tailwind CSS taught me how to create reusable UI elements, manage component logic, and enhance styling efficiency</p>
-      <div class="card-actions justify-end">
-        <button class="btn btn-secondary text-white "><a href="./src/components.html">Learn More</a></button>
-      </div>
+  <!--contact-->
+  <section id="contact" class="contact-section" aria-labelledby="contact-title">
+    <div class="contact-card">
+      <p class="eyebrow">contact / next steps</p>
+      <h2 id="contact-title">Let’s build something thoughtful.</h2>
+      <p>
+        Have a project, collaboration, or idea in mind? I’d love to hear about it.
+      </p>
+      <a href="mailto:elizajkimball@gmail.com" class="contact-link">
+        <span>Email me</span>
+        <small>elizajkimball@gmail.com</small>
+      </a>
     </div>
-  </div>
+    <footer class="site-footer">
+      <p>Copyright &copy; <span id="current-year"></span> &bull; Eliza Kimball</p>
+    </footer>
+  </section>
 
-  <!--card 4-->
-  <div class="card bg-base-100 w-96 shadow-sm">
-    <figure>
-      <img
-        src="/assets/sass_cover-COrKTpXu.png"
-        alt="Shoes" />
-    </figure>
-    <div class="card-body">
-      <h2 class="card-title text-black">Enhancing Responsive Web Design with SASS</h2>
-      <p>Using SCSS, I built a responsive diner website with adaptive navigation, dynamic card layouts, and a structured footer</p>
-      <div class="card-actions justify-end">
-        <button class="btn btn-secondary text-white "><a href="./src/sass.html">Learn More</a></button>
-      </div>
-    </div>
-  </div>
-
-  <!--card 5-->
-  <div class="card bg-base-100 w-96 shadow-sm">
-    <figure>
-      <img
-        src="/assets/kidswhocount-CrN10o66.png"
-        alt="Shoes" />
-    </figure>
-    <div class="card-body">
-      <h2 class="card-title text-black">A Fresh Start for Giving</h2>
-      <p>Redesigning Kids Who Count’s website and creating a more engaging and user-friendly experience for families</p>
-      <div class="card-actions justify-end">
-        <button class="btn btn-secondary text-white "><a href="./src/kidswhocount.html">Learn More</a></button>
-      </div>
-    </div>
-  </div>
-
-  <!--card 6-->
-  <div class="card bg-base-100 w-96 shadow-sm">
-    <figure>
-      <img
-        src="/assets/tscover-BpAAgoG6.png"
-        alt="Shoes" />
-    </figure>
-    <div class="card-body">
-      <h2 class="card-title text-black">Enhancing JavaScript with TypeScript</h2>
-      <p>This project categorizes TypeScript’s types into three main groups: basic types, array types, and special types</p>
-      <div class="card-actions justify-end">
-        <button class="btn btn-secondary text-white "><a href="./src/tstypes.html">Learn More</a></button>
-      </div>
-    </div>
-  </div>
-
-</div>
-
-<!--contact-->
-<h2 id="contact" class="pl-8 text-4xl mt-6 max-w-7xl mx-auto text-secondary">Contact</h2>
-   <div class="flex w-full flex-col max-w-7xl mx-auto">
-    <div class="divider"></div>
-        <p class="mt-2 text-lg ml-8">Let's work together!</p>
-        <!-- Email Link -->
-        <p class="mt-4 text-4xl mb-8 ml-8">
-            <a href="mailto:elizajkimball@gmail.com" class="text-accent font-semibold hover:underline">
-                elizajkimball@gmail.com
-            </a>
-        </p>
-  </div>
- 
-
-<!-- Footer -->
- <footer class="footer-center bg-secondary text-white text-center p-4">
-  <p>Copyright &copy; 2025 &bull; Eliza Kimball</p>
- </footer>
-
-  
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
